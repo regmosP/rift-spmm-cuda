@@ -1,0 +1,8 @@
+# Python: 3.11+ (3.10 is not supported by the pinned Triton 3.9 Windows build).
+# Hardware: NVIDIA GPU with compute capability 8.0+ and a compatible NVIDIA driver.
+# Install the CUDA-enabled torch wheel selected for your OS/driver from pytorch.org.
+torch==2.15.0
+
+# Triton compiler version paired with PyTorch 2.15.0.
+triton==3.9.0; sys_platform == "linux"
+triton-windows==3.9.0.post30; sys_platform == "win32"
